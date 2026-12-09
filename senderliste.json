@@ -1,0 +1,5 @@
+// Senderliste fuer Webradio
+[
+    ["BR Klassik", "http://dispatcher.rndfnk.com/br/brklassik/live/mp3/mid"],
+    ["DLF Kultur", "http://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3"]
+]
